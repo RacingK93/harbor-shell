@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/HarborShell/HarborShell.csproj" />
+  <Project Path="tests/HarborShell.Tests/HarborShell.Tests.csproj" />
+</Solution>

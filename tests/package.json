@@ -1,0 +1,6 @@
+{
+  "private": true,
+  "description": "Local-only SSH/SFTP development fixtures for the .NET app",
+  "scripts": { "test": "node protocol.cjs" },
+  "devDependencies": { "ssh2": "^1.17.0" }
+}

@@ -1,0 +1,8 @@
+**/bin/
+**/obj/
+.vs/
+.tools/
+release/
+test-results/
+*.user
+**/node_modules/
